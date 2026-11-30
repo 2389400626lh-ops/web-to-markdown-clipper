@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web-to-Markdown AI Clipper</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>Markdown AI Clipper</h1>
+      <p id="meta" class="meta">Extracting page...</p>
+    </div>
+    <span id="tokenBadge" class="badge">~0 tok</span>
+  </header>
+
+  <label class="toggle">
+    <input type="checkbox" id="frontmatterToggle" checked />
+    <span>Include YAML frontmatter (title, URL, date)</span>
+  </label>
+
+  <textarea id="preview" readonly placeholder="Extracted Markdown preview..."></textarea>
+
+  <div class="actions">
+    <button id="copyBtn" class="btn primary">Copy Markdown</button>
+    <button id="downloadBtn" class="btn secondary">Download .md</button>
+  </div>
+
+  <p id="status" class="status" role="status"></p>
+  <script src="popup.js"></script>
+</body>
+</html>

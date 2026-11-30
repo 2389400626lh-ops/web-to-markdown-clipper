@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Web-to-Markdown AI Clipper",
+  "version": "0.1.0",
+  "description": "One-click clean Markdown extractor for web pages, docs, and GitHub issues with code blocks, tables, and LLM token estimation.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Clip Page as Markdown for AI",
+    "default_popup": "popup.html"
+  }
+}
